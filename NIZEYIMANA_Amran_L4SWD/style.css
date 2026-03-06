@@ -1,0 +1,109 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    position:fixed;
+    width:230px;
+    height:100%;
+    background:#5a3e2b; /* brown */
+    padding-top:20px;
+    transition:all 0.3s ease;
+}
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.sidebar a{
+    display:block;
+    padding:12px 20px;
+    color:white;
+    text-decoration:none;
+    transition:all 0.3s ease;
+}
+
+.sidebar a:hover{
+    background:#8b5e3c;
+    padding-left:30px;
+}
+
+/* MAIN CONTENT */
+
+.main{
+    margin-left:230px;
+    padding:25px;
+}
+
+/* DASHBOARD CARDS */
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    margin-bottom:20px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* FORMS */
+
+form{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    width:420px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:10px;
+    border:none;
+    background:#8b5e3c;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#6f4a2d;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#8b5e3c;
+    color:white;
+}
+
+td,th{
+    padding:10px;
+}
+
+/* BACK BUTTON */
+
+.backbtn{
+    margin-top:15px;
+    background:#c0392b;
+}
